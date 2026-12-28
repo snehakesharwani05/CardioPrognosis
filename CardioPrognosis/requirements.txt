@@ -1,0 +1,16 @@
+
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+jupyter
+ucimlrepo
+fastapi
+uvicorn[standard]
+pydantic
+joblib
+shap
+imbalanced-learn
+pytest
+httpx
